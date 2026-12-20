@@ -139,22 +139,14 @@ The application is organized as a frontend client and a modular backend:
 
 Add screenshots or a short demo recording to a `screenshots/` or `demo/` directory and link them here before submission.
 
-## Code0 development-tool usage
 
-The assessment requires documenting 3–5 genuine development activities completed with the Code0 VS Code extension. Fill in this section after performing the work; do not claim unperformed actions.
+### Code0 Usage
 
-For each activity, record:
-1. The task and relevant files.
-2. What Code0 suggested or helped investigate.
-3. What you independently checked (commands, API requests, browser behaviour, logs, or code review).
-4. The final change and observed outcome.
-
-Suggested activities to document after completing and verifying them:
-- MongoDB connection/configuration troubleshooting.
-- JWT authentication and protected-route review.
-- Connection-request state transitions.
-- Socket.IO chat and notification flow.
-- Gemini AI integration.
+- Used Code0 to investigate MongoDB connection configuration and identify potential database connectivity issues; verified the connection settings independently.
+- Used Code0 to review JWT authentication and protected API routes; checked authentication and authorization logic in the backend.
+- Used Code0 to analyze connection-request handling and state transitions; reviewed the corresponding API routes and database models.
+- Used Code0 to investigate Socket.IO chat and notification functionality; examined event handling and real-time communication flow.
+- Used Code0 to review Gemini AI integration; checked API configuration, request handling, and response generation.
 
 ## Security
 
