@@ -227,7 +227,41 @@ flowchart TB
 
 ## Screenshots and Demonstration
 
-Add screenshots or a short demo recording to a `screenshots/` or `demo/` directory and link them here before submission.
+### Application Screenshots
+
+**1. Landing Page**
+
+![DevTinder Landing Page](screenshots/landing_page.png)
+
+**2. Login Page**
+
+![DevTinder Login](screenshots/login.png)
+
+**3. Sign Up Page**
+
+![DevTinder Signup](screenshots/signup.png)
+
+**4. Developer Profile Setup**
+
+![DevTinder User Profile](screenshots/user_profile.png)
+
+**5. Developer Discovery Feed**
+
+![DevTinder Feed](screenshots/Feed.png)
+
+**6. Connections**
+
+![DevTinder Connections](screenshots/Connection.png)
+
+**7. Real-Time Chat**
+
+![DevTinder Chat](screenshots/Chat.png)
+
+### Demo Video
+
+Watch the complete walkthrough of DevTinder, showcasing authentication, profile customization, developer discovery, connection management, and real-time chat.
+
+[▶ Watch DevTinder Demo Video](demo/DevTinder%20Demo.mp4)
 
 ## Code0 Usage
 
